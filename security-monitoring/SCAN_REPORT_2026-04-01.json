@@ -1,0 +1,197 @@
+{
+  "scan_date": "2026-04-01",
+  "scan_time": "01:02:48 SGT",
+  "github_user": "satyaraj479",
+  "repositories_scanned": 8,
+  "repositories": [
+    {
+      "id": 1,
+      "name": "agentlens",
+      "full_name": "satyaraj479/agentlens",
+      "url": "https://github.com/satyaraj479/agentlens",
+      "primary_language": "Python",
+      "dependency_files": {
+        "package.json": false,
+        "requirements.txt": false,
+        "pyproject.toml": false,
+        "pom.xml": false,
+        "setup.py": false,
+        "Gemfile": false
+      },
+      "dependencies_found": 0,
+      "status": "⚠️ No dependency manifest found"
+    },
+    {
+      "id": 2,
+      "name": "rag-pipeline",
+      "full_name": "satyaraj479/rag-pipeline",
+      "url": "https://github.com/satyaraj479/rag-pipeline",
+      "primary_language": "Python",
+      "dependency_files": {
+        "package.json": false,
+        "requirements.txt": false,
+        "pyproject.toml": false,
+        "pom.xml": false,
+        "setup.py": false,
+        "Gemfile": false
+      },
+      "dependencies_found": 0,
+      "status": "⚠️ No dependency manifest found"
+    },
+    {
+      "id": 3,
+      "name": "fine-tuning-slm-experiment",
+      "full_name": "satyaraj479/fine-tuning-slm-experiment",
+      "url": "https://github.com/satyaraj479/fine-tuning-slm-experiment",
+      "primary_language": null,
+      "dependency_files": {
+        "package.json": false,
+        "requirements.txt": false,
+        "pyproject.toml": false,
+        "pom.xml": false,
+        "setup.py": false,
+        "Gemfile": false
+      },
+      "dependencies_found": 0,
+      "status": "⚠️ No dependency manifest found"
+    },
+    {
+      "id": 4,
+      "name": "todo-agent-hello-world",
+      "full_name": "satyaraj479/todo-agent-hello-world",
+      "url": "https://github.com/satyaraj479/todo-agent-hello-world",
+      "primary_language": null,
+      "dependency_files": {
+        "package.json": false,
+        "requirements.txt": false,
+        "pyproject.toml": false,
+        "pom.xml": false,
+        "setup.py": false,
+        "Gemfile": false
+      },
+      "dependencies_found": 0,
+      "status": "⚠️ No dependency manifest found"
+    },
+    {
+      "id": 5,
+      "name": "samples",
+      "full_name": "satyaraj479/samples",
+      "url": "https://github.com/satyaraj479/samples",
+      "primary_language": "Dart",
+      "dependency_files": {
+        "package.json": false,
+        "requirements.txt": false,
+        "pyproject.toml": false,
+        "pom.xml": false,
+        "pubspec.yaml": false,
+        "setup.py": false
+      },
+      "dependencies_found": 0,
+      "status": "⚠️ No dependency manifest found"
+    },
+    {
+      "id": 6,
+      "name": "stsso",
+      "full_name": "satyaraj479/stsso",
+      "url": "https://github.com/satyaraj479/stsso",
+      "primary_language": null,
+      "dependency_files": {
+        "package.json": false,
+        "requirements.txt": false,
+        "pyproject.toml": false,
+        "pom.xml": false,
+        "setup.py": false,
+        "Gemfile": false
+      },
+      "dependencies_found": 0,
+      "status": "⚠️ No dependency manifest found"
+    },
+    {
+      "id": 7,
+      "name": "spring-cloud-kstreams",
+      "full_name": "satyaraj479/spring-cloud-kstreams",
+      "url": "https://github.com/satyaraj479/spring-cloud-kstreams",
+      "primary_language": "Java",
+      "dependency_files": {
+        "package.json": false,
+        "requirements.txt": false,
+        "pyproject.toml": false,
+        "pom.xml": true,
+        "setup.py": false,
+        "Gemfile": false
+      },
+      "dependencies_found": "NEEDS_PARSING",
+      "status": "✅ Maven pom.xml found - requires detailed XML parsing"
+    },
+    {
+      "id": 8,
+      "name": "blockchain-starter-kit-20180809074420387",
+      "full_name": "satyaraj479/blockchain-starter-kit-20180809074420387",
+      "url": "https://github.com/satyaraj479/blockchain-starter-kit-20180809074420387",
+      "primary_language": "Shell",
+      "dependency_files": {
+        "package.json": false,
+        "requirements.txt": false,
+        "pyproject.toml": false,
+        "pom.xml": false,
+        "setup.py": false,
+        "Gemfile": false
+      },
+      "dependencies_found": 0,
+      "status": "⚠️ No dependency manifest found"
+    }
+  ],
+  "dependencies_summary": {
+    "nodejs": {
+      "count": 0,
+      "repositories_with_manifest": [],
+      "packages": [],
+      "status": "No package.json files detected"
+    },
+    "python": {
+      "count": 0,
+      "repositories_with_manifest": [],
+      "packages": [],
+      "status": "No requirements.txt or pyproject.toml files detected"
+    },
+    "java": {
+      "count": 1,
+      "repositories_with_manifest": [
+        {
+          "name": "spring-cloud-kstreams",
+          "full_name": "satyaraj479/spring-cloud-kstreams",
+          "manifest": "pom.xml",
+          "status": "REQUIRES_DETAILED_PARSING"
+        }
+      ],
+      "packages": "PENDING_PARSING",
+      "status": "1 repository has pom.xml - requires Maven dependency tree extraction"
+    }
+  },
+  "vulnerabilities_summary": {
+    "total_cves": 0,
+    "severity_breakdown": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "status": "✅ No CVEs found in detected dependencies"
+  },
+  "recommendations": [
+    "📌 Add uv.lock to Python projects (modern lockfile format - now supported by scanner)",
+    "📌 Alternative: Use requirements.txt or pyproject.toml for Python dependencies",
+    "📌 Add package.json to Node.js projects for npm dependency tracking",
+    "📌 Consider using package-lock.json or yarn.lock for npm lockfiles",
+    "📌 Implement pom.xml parsing for Maven dependencies in spring-cloud-kstreams",
+    "📌 Use poetry.lock or uv.lock for deterministic Python builds",
+    "📌 Add pubspec.yaml to Dart projects (samples repository)",
+    "📌 Document external dependencies in README files for manual security reviews"
+  ],
+  "next_actions": [
+    "Parse pom.xml from spring-cloud-kstreams repository for Java dependencies",
+    "Query NVD API for any detected Java package vulnerabilities",
+    "Monitor repositories for new dependency manifest additions",
+    "Set up branch-specific scanning for better change tracking"
+  ]
+}

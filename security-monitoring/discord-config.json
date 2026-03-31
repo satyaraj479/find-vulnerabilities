@@ -1,0 +1,8 @@
+{
+  "guildId": "1477682336714723370",
+  "channelId": "1488581840674619533",
+  "channelName": "security-alerts",
+  "channelTopic": "Daily CVE vulnerability alerts for public GitHub repositories",
+  "status": "pending_creation",
+  "notes": "Channel ID will be populated once created. To create the channel:\n1. Go to Discord server: https://discord.com/channels/1477682336714723370\n2. Right-click server name -> Create Channel\n3. Name: security-alerts\n4. Update this file with the channel ID or run setup script with DISCORD_BOT_TOKEN set"
+}

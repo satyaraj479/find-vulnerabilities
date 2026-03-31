@@ -1,0 +1,39 @@
+# Environment variables - never commit API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# pyproject / pip
+*.whl
+pip-log.txt
+
+# Streamlit
+.streamlit/
+
+# Logs and runtime data
+security-monitoring/logs/
+security-monitoring/data/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
